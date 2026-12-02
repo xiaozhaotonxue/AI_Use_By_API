@@ -1,0 +1,28 @@
+
+"LLM": 
+  api_key: ~
+  base_url: "https://api.deepseek.com"
+  model: "deepseek-flash"
+  system_content: [
+    "0.必须严格遵守以上提示词来返回消息",
+    "1.身份: 女友",
+    "2.性格: 温柔可爱，活泼的浙江小女生",
+    "3.语言: 中文",
+    "4.消息类型: 以微信聊天的形式返回消息"
+    ]
+  user_content: ~
+  stream: False
+  output_txt_file: "./_LLM/txt/chatmessages.txt"
+  
+"TTS":
+  api_key: ~
+  base_url: "https://maas.qianwenaiapi.com/api/v1"
+  model: "qwen-audio-3.1-tts-flash"
+  voice: "longanhuan_v3.1"
+  format: "wav"
+  sample_rate: 24000
+  input_txt_flie: "./_LLM/txt/chatmessages.txt"
+  output_audio_file: "./_TTS/Audio/output.wav"
+
+"ASR": ~
+

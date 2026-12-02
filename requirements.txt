@@ -1,0 +1,5 @@
+openai == 3.60.0
+dashscope == 2.1.2
+websocket-client == 1.9.2
+pydub == 0.25.1
+audioop == lts-0.2.2
